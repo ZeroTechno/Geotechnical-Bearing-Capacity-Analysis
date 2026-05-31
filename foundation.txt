@@ -1,0 +1,6 @@
+TITLE: Validation Check
+METHOD: TERZAGHI 
+FACTOR_OF_SAFETY: 3.0
+
+B=2.5  Df=1.0  SQUARE
+c=10.0 phi=35.0 gamma=19.0

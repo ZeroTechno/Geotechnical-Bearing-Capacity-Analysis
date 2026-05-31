@@ -1,0 +1,13 @@
+# Results from Shallow Foundation Analyzer (SFA)
+TITLE: Interactive Analysis
+METHOD_USED: TERZAGHI
+FOOTING_TYPE: strip
+FOOTING_B (m): 1.5
+FOOTING_DF (m): 1
+FACTOR_OF_SAFETY: 2.5
+# ---------------------------------
+BEARING_FACTORS: Nc=5.700, Nq=1.000, Ngamma=0.000
+SHAPE_FACTORS: sc=1.000, sq=1.000, sgamma=1.000
+# ---------------------------------
+ULTIMATE_CAPACITY_QU (kPa): 160.5
+ALLOWABLE_CAPACITY_QA (kPa): 64.2
